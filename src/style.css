@@ -1,0 +1,103 @@
+ @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+        body {
+            background: #18181b;
+            color: #f3f3f7;
+            font-family: 'Montserrat', Arial, sans-serif;
+            margin: 0;
+            min-height: 100vh;
+        }
+        header {
+            background: #23232b;
+            padding: 2rem 0 1rem 0;
+            text-align: center;
+            box-shadow: 0 2px 16px #0008;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: #39ff14;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-shadow: 0 0 8px #39ff14aa, 0 2px 8px #000a;
+        }
+        .container {
+            max-width: 420px;
+            margin: 2rem auto;
+            background: #23232b;
+            border-radius: 18px;
+            box-shadow: 0 4px 32px #000a;
+            padding: 2rem 2.5rem 2.5rem 2.5rem;
+        }
+        label {
+            display: block;
+            margin: 1.2rem 0 0.4rem 0;
+            font-weight: 600;
+            color: #fff;
+            letter-spacing: 1px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 0.7rem;
+            border-radius: 8px;
+            border: none;
+            margin-bottom: 0.5rem;
+            background: #18181b;
+            color: #fff;
+            font-size: 1rem;
+            margin-top: 0.2rem;
+            box-shadow: 0 1px 4px #0004;
+        }
+        textarea {
+            resize: vertical;
+            min-height: 60px;
+        }
+        .neon-btn {
+            background: linear-gradient(90deg, #39ff14 0%, #00e0ff 100%);
+            color: #18181b;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            padding: 0.9rem 2.2rem;
+            font-size: 1.1rem;
+            margin-top: 1.2rem;
+            cursor: pointer;
+            box-shadow: 0 0 12px #39ff14aa, 0 2px 8px #000a;
+            transition: transform 0.1s, box-shadow 0.2s;
+        }
+        .neon-btn:hover {
+            transform: scale(1.04);
+            box-shadow: 0 0 24px #00e0ffaa, 0 4px 16px #000a;
+        }
+        .hidden {
+            display: none;
+        }
+        .roast-section {
+            text-align: center;
+            padding: 2rem 1rem 1rem 1rem;
+        }
+        .roast-section h2 {
+            font-size: 2rem;
+            color: #ff39a6;
+            margin-bottom: 1.2rem;
+            text-shadow: 0 0 8px #ff39a6aa;
+        }
+        .roast-text {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            color: #fff;
+            line-height: 1.5;
+        }
+        .meme-img {
+            max-width: 90%;
+            border-radius: 12px;
+            margin: 1.2rem auto 0 auto;
+            box-shadow: 0 0 24px #000a;
+            display: block;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 1.2rem 0.7rem 1.5rem 0.7rem;
+            }
+            header h1 {
+                font-size: 1.3rem;
+            }
+        }
